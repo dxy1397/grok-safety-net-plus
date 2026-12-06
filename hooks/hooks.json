@@ -1,0 +1,1 @@
+{"hooks":{"PreToolUse":[{"hooks":[{"command":"python3 \"${CURSOR_PLUGIN_ROOT}/hooks/check-command.py\"","type":"command"}],"matcher":"Bash|Shell|run_command"}]}}
